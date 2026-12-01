@@ -1,0 +1,650 @@
+{
+  "pbtResults": {
+    "5.2 Write property test for table names": {
+      "status": "passed",
+      "lastRunTimestamp": 1796157597055
+    },
+    "2.3 Write property test for the key round trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1796157709740
+    }
+  },
+  "executionHistory": {
+    "1.1 Create the root manifest and toolchain pins": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289049
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157293669
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157350551
+      }
+    ],
+    "1.2 Add shared TypeScript config and package skeletons": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289156
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157352462
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157423149
+      }
+    ],
+    "1.3 Add ESLint, Prettier and Vitest config": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289183
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157425167
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157452175
+      }
+    ],
+    "2.1 Implement `packages/core/src/keys.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289235
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157457735
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157548505
+      }
+    ],
+    "2.2 Write property test for key shapes": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289264
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157556126
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157619886
+      }
+    ],
+    "2.3 Write property test for the key round trip": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289321
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157667549
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157767445
+      }
+    ],
+    "2.4 Write property test for invalid IDs": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289348
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157773539
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157854658
+      }
+    ],
+    "2.5 Write the per-case key builder tests": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289373
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157859428
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157908808
+      }
+    ],
+    "3.1 Implement `infra/src/stage.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289397
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157457808
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157548558
+      }
+    ],
+    "3.2 Write property test for accepted stages": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289416
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157556201
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157619935
+      }
+    ],
+    "3.3 Write property test for rejected stages": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289440
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157668344
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157767092
+      }
+    ],
+    "3.4 Write unit tests for stage edge cases": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289461
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157774578
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157856393
+      }
+    ],
+    "3.5 Implement `infra/src/stack-name.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289489
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157458127
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157548644
+      }
+    ],
+    "4.1 Implement `infra/src/app.ts` with the Data stack": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289511
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157556295
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157620675
+      }
+    ],
+    "4.2 Write property test for stack names": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289532
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157669200
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157769616
+      }
+    ],
+    "4.3 Implement `infra/src/nag.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289555
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157669815
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157768520
+      }
+    ],
+    "4.4 Implement the entrypoints and CDK config": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289576
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157775428
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157854128
+      }
+    ],
+    "4.5 Write the Nag_Test": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289599
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157776168
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157855362
+      }
+    ],
+    "4.6 Write unit tests for the CDK app": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289623
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157860186
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157907727
+      }
+    ],
+    "5.1 Add `docker-compose.yml` and `tests/src/dynamo.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289649
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157458935
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157549169
+      }
+    ],
+    "5.2 Write property test for table names": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289668
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157556368
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157621489
+      }
+    ],
+    "5.3 Write the DynamoDB Local integration test": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289689
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157556514
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157622082
+      }
+    ],
+    "6.1 Add the hook and wrapper": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289712
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157459560
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157549982
+      }
+    ],
+    "6.2 Write tests for the hook wrapper": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289739
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157626794
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157664755
+      }
+    ],
+    "7. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289760
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157912749
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157964882
+      }
+    ],
+    "8.1 Check the gate end to end and fix wiring gaps": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289783
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157971441
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158030627
+      }
+    ],
+    "9.1 Update `README.md`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289813
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157971818
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158031383
+      }
+    ],
+    "9.2 Add the Checks section to `AGENTS.md`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289840
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157972882
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158032462
+      }
+    ],
+    "9.3 Add the Tooling line to `.kiro/steering/tech.md`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289864
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157973503
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158033485
+      }
+    ],
+    "10.1 Write `tests/test/workspace.test.ts`": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289889
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158036115
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158084361
+      }
+    ],
+    "11. Run the manual pull request checks and record them in the PR description": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289917
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158086521
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158350469
+      }
+    ],
+    "12. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289938
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158353141
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158387348
+      }
+    ],
+    "13. Spec naming cleanup (outside ENP-2's acceptance criteria)": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157289997
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158390620
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158415303
+      }
+    ],
+    "14. Open the pull request": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157290030
+      },
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158434655
+      }
+    ],
+    "1. Set up the workspace and tooling": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157452234
+      }
+    ],
+    "5. Implement the DynamoDB Local harness": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157622126
+      }
+    ],
+    "6. Implement the Kiro format hook": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157664802
+      }
+    ],
+    "3. Implement stage handling and stack naming": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157856441
+      }
+    ],
+    "4. Implement the CDK app and the synth and nag entrypoints": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157907773
+      }
+    ],
+    "2. Implement the key builders": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796157908860
+      }
+    ],
+    "8. Wire the verify gate": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158030678
+      }
+    ],
+    "9. Write the documentation": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158033538
+      }
+    ],
+    "10. Add the workspace conformance test": [
+      {
+        "executionId": "4feee97f-b19d-4b75-8bb4-3e9ed3c10717",
+        "chatSessionId": "sess_2a9375f9-80c5-4364-a4da-8e54be393bf9",
+        "timestamp": 1796158084494
+      }
+    ]
+  }
+}
