@@ -65,7 +65,7 @@ Constraints that apply to every task:
     - This task is required by R6.13 and is not optional
     - _Requirements: 6.13_
 
-  - [ ]* 2.6 Write a test for package exports
+  - [ ] 2.6 Write a test for package exports
     - Assert the four builders and `InvalidKeyIdError` are exported from `@enplace/core`
     - _Requirements: 6.1_
 
@@ -214,7 +214,7 @@ Constraints that apply to every task:
   - Check that nothing in the repo still links to `.kiro/specs/kiro-setup`
   - In the PR description, list this under a "Cleanup outside the ticket" heading
 
-- [-] 14. Open the pull request
+- [x] 14. Open the pull request
   - Create a branch with ENP-2's Linear git branch name: `alexmorask/enp-2-repo-scaffold-and-the-pnpm-verify-gate`
   - Stage the files by name (no `git add -A`), commit, and push the branch
   - Open a PR titled `ENP-2: Repo scaffold and the pnpm verify gate`
