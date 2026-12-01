@@ -8,6 +8,7 @@ Environment: macOS arm64, Node v24.18.0 (nvm), pnpm 10.34.9, DynamoDB Local in D
 | - | ----- | ----------- | ------ |
 | 1 | `pnpm --version` prints 10.x | 1.6 precondition | PASS (10.34.9) |
 | 2 | Format hook formats an agent-written `.ts` file | 10.2 | PASS with a caveat (see below) |
+| 2b | PostFileSave on an edit of an existing tracked file | 10.2 | PASS (effect observed) |
 | 3 | No `.github/workflows`; `apps/`, `services/` only `.gitkeep` | 12.4 | PASS |
 | 4 | Clean copy: `pnpm install && pnpm verify` | 1.4, 1.5 | PASS (exit 0) |
 | 5 | Node 22: `pnpm install` fails with engine message | 1.6 | PASS (ERR_PNPM_UNSUPPORTED_ENGINE, exit 1) |
@@ -41,6 +42,19 @@ Environment: macOS arm64, Node v24.18.0 (nvm), pnpm 10.34.9, DynamoDB Local in D
 - Scope: this confirms `PostFileCreate` on an agent-created file. `PostFileSave` (editing an existing file) was not exercised separately.
 - Scratch file deleted.
 
+## 2b. Format hook on an edit of an existing file (R10.2)
+- Used the file-edit (replace) tool on the tracked file `packages/core/src/index.ts`, appending this line after `export * from './keys';`:
+  ```
+  export const   x_hook_check  =   "a" ;
+  ```
+- Read back after about 4 seconds:
+  ```
+  export * from './keys';
+  export const x_hook_check = 'a';
+  ```
+- Spacing, quotes and semicolon were normalized, so the `PostFileSave` hook in `.kiro/hooks/format-on-save.json` ran on the agent's edit. No hook change needed. PASS.
+- Limits: I observed the effect, not the hook process. The edit tool is not known to format on its own, but I did not test it with the hook disabled.
+- Revert: `git checkout -- packages/core/src/index.ts` was blocked by the environment, so I removed the line with the edit tool. `git diff --stat packages/core` was empty afterwards.
 ## 3. R12.4 layout
 
 - `ls .github` → `No such file or directory` (exit 1, so `.github/workflows` does not exist).

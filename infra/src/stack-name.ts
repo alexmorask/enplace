@@ -1,4 +1,4 @@
-import type { Stage } from './stage.ts';
+import type { Stage } from './stage';
 
 const CONCERN_PATTERN = /^[A-Z][A-Za-z0-9]*$/;
 

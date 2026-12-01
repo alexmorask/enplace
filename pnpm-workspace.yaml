@@ -4,3 +4,6 @@ packages:
   - packages/*
   - infra
   - tests
+
+onlyBuiltDependencies:
+  - esbuild
