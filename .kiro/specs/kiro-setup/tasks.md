@@ -26,5 +26,5 @@
   - [x] 5.3 Confirm `tech.md` links all four `docs/` files, no doc references a Notion page by name, and `AGENTS.md` shares no content with the steering files
   - [x] 5.4 Grep `docs/` for `<b>`, `</b>`, `<code>`, `</code>`, `<i>`, `</i>`, `<strong>`, `<em>` in text outside backticks and code fences and confirm no matches. Confirm the deploy-target line matches Req 4.2 and doesn't mention `pnpm verify`
   - [x] 5.5 Confirm `AGENTS.md` has a "Hard rules" section containing only "Added in ENP-3."
-  - [ ] 5.6 Push branch and confirm Mermaid renders on GitHub
-  - [ ] 5.7 Open a PR titled "ENP-1: Kiro setup: steering, AGENTS.md, and technical docs". In the description, list each acceptance criterion from the Linear ticket (AC1–AC6) with one line on how it was met or checked. Note that the "ask Kiro how a household member is stored" check is left for Alex to run after review
+  - [ ] 5.6 Push branch and confirm Mermaid renders on GitHub (pushed; rendering not yet confirmed)
+  - [x] 5.7 Open a PR titled "ENP-1: Kiro setup: steering, AGENTS.md, and technical docs". In the description, list each acceptance criterion from the Linear ticket (AC1–AC6) with one line on how it was met or checked. Note that the "ask Kiro how a household member is stored" check is left for Alex to run after review
