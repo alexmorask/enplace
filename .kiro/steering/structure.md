@@ -13,3 +13,5 @@ design/      Design system files: tokens and screen boards.
 ```
 
 DynamoDB keys are built only by `packages/core/src/keys.ts`.
+
+Specs live in `.kiro/specs/enp-<number>-<short-slug>/` and record one ticket's plan. They are not updated after the ticket merges. Lasting knowledge goes in `docs/` and steering.

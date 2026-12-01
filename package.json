@@ -1,0 +1,29 @@
+{
+  "name": "enplace",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "pnpm@10.34.9",
+  "scripts": {
+    "verify": "echo '==> typecheck' && pnpm typecheck && echo '==> lint' && pnpm lint && echo '==> test' && pnpm test && echo '==> synth' && pnpm synth && echo '==> nag' && pnpm nag",
+    "typecheck": "pnpm -r run typecheck && tsc --noEmit -p .kiro/hooks",
+    "lint": "eslint . --max-warnings 0",
+    "test": "vitest run",
+    "synth": "ENPLACE_STAGE=dev pnpm --filter @enplace/infra run synth",
+    "nag": "ENPLACE_STAGE=dev pnpm --filter @enplace/infra run nag",
+    "format": "prettier --write --ignore-unknown"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "eslint": "^9",
+    "fast-check": "^4.11.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

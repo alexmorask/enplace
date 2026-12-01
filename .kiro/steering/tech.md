@@ -8,6 +8,7 @@
 - **Infrastructure:** AWS CDK in TypeScript.
 - **Billing:** Recurly (hosted fields, webhooks into API Gateway).
 - **AI:** Amazon Bedrock, called only by the Estimate nutrition Lambda.
+- **Tooling:** pnpm 10 workspace, Vitest and fast-check for tests, ESLint 9 and Prettier for lint and format. The CDK stage comes from the `ENPLACE_STAGE` environment variable.
 
 ## Key rules
 
